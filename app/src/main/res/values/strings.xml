@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AiProject</string>
+    <string name="search_hint">搜索条目（防抖 300ms）</string>
+    <string name="sync_remote">同步远端数据</string>
+    <string name="empty_list">暂无条目，点击右下角 + 添加</string>
+    <string name="add_item">新增条目</string>
+    <string name="input_item_title">条目标题</string>
+    <string name="confirm">添加</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+</resources>
